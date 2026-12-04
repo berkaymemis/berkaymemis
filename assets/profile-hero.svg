@@ -298,10 +298,10 @@
     <rect x="35" y="340" width="420" height="54" rx="8" fill="#0d1527" fill-opacity="0.9" stroke="#8b5cf6" stroke-width="1" />
     <rect x="35" y="340" width="4" height="54" rx="2" fill="#8b5cf6" />
     <text x="50" y="361" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">
-      DUAL RUNTIME // QT5 (QGIS 3) + QT6 (QGIS 4)
+      URBAN CROSS SECTION // QGIS HUB #7031
     </text>
     <text x="50" y="380" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#94a3b8">
-      Zero-dependency native OpenXML &amp; QPainter vector chart engines
+      Streetmix-style sections &amp; 1:1000 polyline topographic A-B-C profiles
     </text>
   </g>
 
@@ -326,11 +326,11 @@
   </text>
   
   <text x="46" y="112" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#00f5d4" letter-spacing="0.5">
-    URBAN PLANNER &amp; SPATIAL SYSTEMS ENGINEER
+    URBAN &amp; REGIONAL PLANNER · QGIS PLUGIN CREATOR
   </text>
   
   <text x="46" y="132" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#94a3b8">
-    Spatial Demographics · CDVI Disaster Risk · PyQGIS Systems Architect
+    Urban Design · Spatial Demographics · QGIS-Based Planning Workflows
   </text>
 
   <!-- Outer Card Tech Border -->
